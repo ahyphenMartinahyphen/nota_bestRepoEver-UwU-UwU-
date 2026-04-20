@@ -1,0 +1,406 @@
+{
+	"additionalNodes": [],
+	"additionalParameters": {
+		"root": {
+			"height": 88,
+			"width": 180
+		}
+	},
+	"inputs": [],
+	"outputs": [],
+	"properties": {
+		"7CewtWCzVofEU6IzVEJi5N3TPaBMWGkE": {
+			"height": 94,
+			"title": "store",
+			"width": 282,
+			"x": 1448,
+			"y": -447
+		},
+		"AVEifSHdXvgk6mSHDl16wBSxv5pjyzKR": {
+			"height": 72,
+			"title": "echo",
+			"width": 134,
+			"x": 1337,
+			"y": 385
+		},
+		"JJwEQIukZ9JVuOTRAdv5mG5Pdm27TXLt": {
+			"height": 70,
+			"title": "parallel",
+			"width": 202,
+			"x": 910,
+			"y": -387
+		},
+		"KKEP9BFO0Tp8USuDV3AR5Xc4Yfm1Xdmb": {
+			"height": 72,
+			"title": "echo",
+			"width": 131,
+			"x": 1344,
+			"y": 90
+		},
+		"Q1SXBQM0BlQMmWusCG44DMMU2NOrgNqP": {
+			"height": 70,
+			"title": "roleSplit",
+			"width": 202,
+			"x": 652,
+			"y": -129
+		},
+		"RwmBxcIn8a6OHWgbpiBvSjySh7asuNOO": {
+			"height": 110,
+			"title": "store",
+			"width": 797,
+			"x": 1340,
+			"y": 169
+		},
+		"bbR17ohCCSXIrNUhMIjEJwydN1K8BOa6": {
+			"height": 90,
+			"title": "luaCondition",
+			"width": 194,
+			"x": 896,
+			"y": 491
+		},
+		"dEr21ks1LK5OPC6ln9u2jrFYWvyf3q1a": {
+			"height": 60,
+			"title": "repeat",
+			"width": 131,
+			"x": 484,
+			"y": 502
+		},
+		"dSpHpAuDDYmlBWOjxO5G9RWZMIZqiVHX": {
+			"height": 70,
+			"title": "parallel",
+			"width": 202,
+			"x": 651,
+			"y": 498
+		},
+		"e1UIzsRGbaYaskOHQdrPITtNF5BuKdB2": {
+			"height": 95,
+			"title": "store",
+			"width": 682,
+			"x": 1340,
+			"y": 286
+		},
+		"eD5flqsSroL0pWkU9t7Bx7Q0ZMYI8CmK": {
+			"height": 72,
+			"title": "wait",
+			"width": 131,
+			"x": 1239,
+			"y": -151
+		},
+		"fYXAkp4sAuYmWnJRYb4bf1GsaAnqH4DN": {
+			"height": 60,
+			"title": "repeat",
+			"width": 131,
+			"x": 489,
+			"y": -125
+		},
+		"hofLINQUBSlhbQJVXPlU0lUSmRJ9SOWy": {
+			"height": 112,
+			"title": "HOOTA.MoveCats",
+			"width": 199,
+			"x": 1160,
+			"y": 484
+		},
+		"j510Bdww6RNQYG1MrwT2fUIi1mmro5vP": {
+			"height": 90,
+			"title": "Common.relativeMove",
+			"width": 508,
+			"x": 1448,
+			"y": -247
+		},
+		"kylOs1wN5atmKpmSfTuYAw22xJT7Z7ZS": {
+			"height": 92,
+			"title": "store",
+			"width": 131,
+			"x": 1345,
+			"y": -1
+		},
+		"ms89ACFPNf94I5QSGRcV6jsiEkCqhyQo": {
+			"height": 56,
+			"title": "sequence",
+			"width": 145,
+			"x": 1179,
+			"y": -388
+		},
+		"pYlhSCiA8iHomBZzV50klRB9YzPyjtz8": {
+			"height": 60,
+			"title": "repeat",
+			"width": 131,
+			"x": 897,
+			"y": 48
+		},
+		"ppfZ2EvwaaJJ2EiSfBswF4cxB8b5McFe": {
+			"height": 92,
+			"title": "store",
+			"width": 131,
+			"x": 1447,
+			"y": -547
+		},
+		"qqWaDRJAE9r2CJzVkZfEzOtCzXm1sbxm": {
+			"height": 60,
+			"title": "sequence",
+			"width": 143,
+			"x": 1071,
+			"y": 48
+		},
+		"ugsngzF7rigl4HOq9LS6PqW9BvcMYoiT": {
+			"height": 94,
+			"title": "store",
+			"width": 533,
+			"x": 1450,
+			"y": -349
+		},
+		"wKNbGWYO0kRAuME0aiPKTWj5haNrbwzr": {
+			"height": 72,
+			"title": "wait",
+			"width": 131,
+			"x": 1161,
+			"y": 621
+		},
+		"zEfZhOGoPOzIMnFvIXUAKSBGlgkHbv4I": {
+			"height": 70,
+			"title": "parallel",
+			"width": 202,
+			"x": 243,
+			"y": 6
+		}
+	},
+	"roles": [ {
+		"categories": [ "HOOTA.Maverick" ],
+		"name": "Role 1"
+	}, {
+		"categories": [ "nota_mastr_ukol1.peewees" ],
+		"name": "Role 2"
+	} ],
+	"root": {
+		"children": [ {
+			"children": [ {
+				"children": [ {
+					"children": [ {
+						"children": [ {
+							"children": [],
+							"id": "ppfZ2EvwaaJJ2EiSfBswF4cxB8b5McFe",
+							"nodeType": "luaCommand",
+							"parameters": [ {
+								"name": "var",
+								"value": "cat"
+							}, {
+								"name": "value",
+								"value": "units"
+							}, {
+								"name": "scriptName",
+								"value": "store"
+							} ],
+							"scriptName": "store"
+						}, {
+							"children": [],
+							"id": "7CewtWCzVofEU6IzVEJi5N3TPaBMWGkE",
+							"nodeType": "luaCommand",
+							"parameters": [ {
+								"name": "var",
+								"value": "catPos"
+							}, {
+								"name": "value",
+								"value": "{Spring.GetUnitPosition(cat[1])}"
+							}, {
+								"name": "scriptName",
+								"value": "store"
+							} ],
+							"scriptName": "store"
+						}, {
+							"children": [],
+							"id": "ugsngzF7rigl4HOq9LS6PqW9BvcMYoiT",
+							"nodeType": "luaCommand",
+							"parameters": [ {
+								"name": "var",
+								"value": "catTarget"
+							}, {
+								"name": "value",
+								"value": "{x = map.Wind().normDirX*300,y = 0, z = map.Wind().normDirZ*300}"
+							}, {
+								"name": "scriptName",
+								"value": "store"
+							} ],
+							"scriptName": "store"
+						}, {
+							"children": [],
+							"id": "j510Bdww6RNQYG1MrwT2fUIi1mmro5vP",
+							"nodeType": "luaCommand",
+							"parameters": [ {
+								"name": "dist",
+								"value": "{x = map.Wind().normDirX*300, z = map.Wind().normDirZ*300}"
+							}, {
+								"name": "fight",
+								"value": "false"
+							}, {
+								"name": "scriptName",
+								"value": "Common.relativeMove"
+							} ],
+							"scriptName": "Common.relativeMove"
+						} ],
+						"id": "ms89ACFPNf94I5QSGRcV6jsiEkCqhyQo",
+						"nodeType": "sequence",
+						"parameters": []
+					}, {
+						"children": [],
+						"id": "eD5flqsSroL0pWkU9t7Bx7Q0ZMYI8CmK",
+						"nodeType": "wait",
+						"parameters": [ {
+							"name": "time",
+							"value": 5
+						} ]
+					} ],
+					"id": "JJwEQIukZ9JVuOTRAdv5mG5Pdm27TXLt",
+					"nodeType": "parallel",
+					"parameters": [ {
+						"name": "mode",
+						"value": "any-success"
+					} ]
+				}, {
+					"children": [ {
+						"children": [ {
+							"children": [],
+							"id": "kylOs1wN5atmKpmSfTuYAw22xJT7Z7ZS",
+							"nodeType": "luaCommand",
+							"parameters": [ {
+								"name": "var",
+								"value": "kittens"
+							}, {
+								"name": "value",
+								"value": "units"
+							}, {
+								"name": "scriptName",
+								"value": "store"
+							} ],
+							"scriptName": "store"
+						}, {
+							"children": [],
+							"id": "KKEP9BFO0Tp8USuDV3AR5Xc4Yfm1Xdmb",
+							"nodeType": "luaCommand",
+							"parameters": [ {
+								"name": "msg",
+								"value": "#kittens"
+							}, {
+								"name": "scriptName",
+								"value": "echo"
+							} ],
+							"scriptName": "echo"
+						}, {
+							"children": [],
+							"id": "RwmBxcIn8a6OHWgbpiBvSjySh7asuNOO",
+							"nodeType": "luaCommand",
+							"parameters": [ {
+								"name": "var",
+								"value": "linePos"
+							}, {
+								"name": "value",
+								"value": "HOOTA.GetLine(map.Wind().normDirX,map.Wind().normDirZ,{x=catPos[1],y=catPos[2],z=catPos[3]},50,#kittens)"
+							}, {
+								"name": "scriptName",
+								"value": "store"
+							} ],
+							"scriptName": "store"
+						}, {
+							"children": [],
+							"id": "e1UIzsRGbaYaskOHQdrPITtNF5BuKdB2",
+							"nodeType": "luaCommand",
+							"parameters": [ {
+								"name": "var",
+								"value": "catFamily"
+							}, {
+								"name": "value",
+								"value": "HOOTA.MergeLists(cat,#cat,kittens,#kittens)"
+							}, {
+								"name": "scriptName",
+								"value": "store"
+							} ],
+							"scriptName": "store"
+						}, {
+							"children": [],
+							"id": "AVEifSHdXvgk6mSHDl16wBSxv5pjyzKR",
+							"nodeType": "luaCommand",
+							"parameters": [ {
+								"name": "msg",
+								"value": "#cat"
+							}, {
+								"name": "scriptName",
+								"value": "echo"
+							} ],
+							"scriptName": "echo"
+						} ],
+						"id": "qqWaDRJAE9r2CJzVkZfEzOtCzXm1sbxm",
+						"nodeType": "sequence",
+						"parameters": []
+					} ],
+					"id": "pYlhSCiA8iHomBZzV50klRB9YzPyjtz8",
+					"nodeType": "repeat",
+					"parameters": []
+				} ],
+				"id": "Q1SXBQM0BlQMmWusCG44DMMU2NOrgNqP",
+				"nodeType": "roleSplit",
+				"parameters": [ {
+					"name": "mode",
+					"value": "any-success"
+				} ]
+			} ],
+			"id": "fYXAkp4sAuYmWnJRYb4bf1GsaAnqH4DN",
+			"nodeType": "repeat",
+			"parameters": []
+		}, {
+			"children": [ {
+				"children": [ {
+					"children": [ {
+						"children": [],
+						"id": "hofLINQUBSlhbQJVXPlU0lUSmRJ9SOWy",
+						"nodeType": "luaCommand",
+						"parameters": [ {
+							"name": "Kittens",
+							"value": "kittens"
+						}, {
+							"name": "Kitten_Positions",
+							"value": "linePos"
+						}, {
+							"name": "fight",
+							"value": "false"
+						}, {
+							"name": "scriptName",
+							"value": "HOOTA.MoveCats"
+						} ],
+						"scriptName": "HOOTA.MoveCats"
+					} ],
+					"id": "bbR17ohCCSXIrNUhMIjEJwydN1K8BOa6",
+					"nodeType": "luaCondition",
+					"parameters": [ {
+						"name": "expression",
+						"value": "#kittens > 0"
+					}, {
+						"name": "repeat",
+						"value": "false"
+					} ]
+				}, {
+					"children": [],
+					"id": "wKNbGWYO0kRAuME0aiPKTWj5haNrbwzr",
+					"nodeType": "wait",
+					"parameters": [ {
+						"name": "time",
+						"value": 5
+					} ]
+				} ],
+				"id": "dSpHpAuDDYmlBWOjxO5G9RWZMIZqiVHX",
+				"nodeType": "parallel",
+				"parameters": [ {
+					"name": "mode",
+					"value": "any-success"
+				} ]
+			} ],
+			"id": "dEr21ks1LK5OPC6ln9u2jrFYWvyf3q1a",
+			"nodeType": "repeat",
+			"parameters": []
+		} ],
+		"id": "zEfZhOGoPOzIMnFvIXUAKSBGlgkHbv4I",
+		"nodeType": "parallel",
+		"parameters": [ {
+			"name": "mode",
+			"value": "all-success"
+		} ]
+	}
+}
